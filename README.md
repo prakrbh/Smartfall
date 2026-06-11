@@ -36,7 +36,7 @@ Smartfall/
 ├── model.py                                          # Clean GRU model implementation
 ├── train.py                                          # Training + evaluation script
 ├── SmartFall_gru.pth                                 # Trained model weights
-└── SmartFall_GRU_Classification_final (1).ipynb      # Original Jupyter notebook
+└── SmartFall_GRU_Classification_final.ipynb      # Original Jupyter notebook
 ```
 
 ---
@@ -155,7 +155,7 @@ print("Fall detected!" if prediction == 1 else "Normal activity")
 
 ### Run the Notebook
 
-Open `SmartFall_GRU_Classification_final (1).ipynb` in Jupyter / Google Colab for an interactive walkthrough of the full pipeline including visualizations.
+Open `SmartFall_GRU_Classification_final.ipynb` in Jupyter / Google Colab for an interactive walkthrough of the full pipeline including visualizations.
 
 ---
 
